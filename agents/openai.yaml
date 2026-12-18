@@ -1,0 +1,4 @@
+interface:
+  display_name: "sijia合格证矢量skill"
+  short_description: "用江城圆体重排合格证，制作可编辑 AI、矢量条码和高清预览"
+  default_prompt: "用 $sijia-certificate-vector 按护腕鼠标垫版式重排这份合格证，核对新款信息和条码，交付可编辑 AI 和高清预览。"
